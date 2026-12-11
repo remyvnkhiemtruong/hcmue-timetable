@@ -1,0 +1,35 @@
+[
+ {
+  "majorCode": "7480201",
+  "id": "cntt",
+  "short": "CNTT",
+  "name": "Công nghệ Thông tin",
+  "curriculumVersion": "du-lieu-hien-co",
+  "sourceUrl": "https://github.com/remyvnkhiemtruong/fit-hcmue-docs/blob/main/docs/.vitepress/data/catalog.mts",
+  "sourceTitle": "fit-hcmue-docs catalog.mts (dữ liệu tạm, chưa xác minh chính thức)",
+  "retrievedAt": "2026-12-11",
+  "verificationStatus": "unverified"
+ },
+ {
+  "majorCode": "7140210",
+  "id": "sp-tin",
+  "short": "SP Tin",
+  "name": "Sư phạm Tin học",
+  "curriculumVersion": "du-lieu-hien-co",
+  "sourceUrl": "https://github.com/remyvnkhiemtruong/fit-hcmue-docs/blob/main/docs/.vitepress/data/catalog.mts",
+  "sourceTitle": "fit-hcmue-docs catalog.mts (dữ liệu tạm, chưa xác minh chính thức)",
+  "retrievedAt": "2026-12-11",
+  "verificationStatus": "unverified"
+ },
+ {
+  "majorCode": "7140103",
+  "id": "cngd",
+  "short": "CNGD",
+  "name": "Công nghệ Giáo dục",
+  "curriculumVersion": "du-lieu-hien-co",
+  "sourceUrl": "https://github.com/remyvnkhiemtruong/fit-hcmue-docs/blob/main/docs/.vitepress/data/catalog.mts",
+  "sourceTitle": "fit-hcmue-docs catalog.mts (dữ liệu tạm, chưa xác minh chính thức)",
+  "retrievedAt": "2026-12-11",
+  "verificationStatus": "unverified"
+ }
+]

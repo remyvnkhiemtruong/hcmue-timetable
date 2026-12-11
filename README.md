@@ -17,3 +17,10 @@ Lưu ý: GitHub Pages công khai dữ liệu (gồm tên giảng viên và lịc
 
 ## Chạy tại máy
 `python -m http.server 8000` trong thư mục này, mở http://localhost:8000. Hoặc mở index.html rồi nạp courses.json thủ công.
+
+## V3 (đang phát triển)
+
+- `data/semesters/2026-2027-hk2/calendar.json`: cấu hình học kỳ (tuần online, khung giờ, lịch đăng ký).
+- `data/*.json`: CTĐT của 3 ngành (CNTT, SP Tin, CNGD) nhập từ fit-hcmue-docs bằng `node scripts/import-curricula/from-fit-docs.js catalog.mts`. **Dữ liệu chưa xác minh chính thức.** Xem `docs/CURRICULUM_COVERAGE.md`.
+- Test: `node tests/smoke.test.js`.
+- Chưa làm: CTĐT 38 ngành còn lại, tiên quyết/học trước/song hành, quyền đăng ký theo lớp sinh viên, Web Worker, so sánh với vét cạn, dark mode.

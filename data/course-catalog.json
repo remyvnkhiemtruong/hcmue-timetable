@@ -1,0 +1,622 @@
+[
+ {
+  "curriculumId": "COMP1010",
+  "name": "Lập trình cơ bản"
+ },
+ {
+  "curriculumId": "COMP1800",
+  "name": "Cơ sở toán trong công nghệ thông tin"
+ },
+ {
+  "curriculumId": "COMP1801",
+  "name": "Toán rời rạc và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1802",
+  "name": "Thiết kế web"
+ },
+ {
+  "curriculumId": "EDTE1840",
+  "name": "Nhập môn công nghệ giáo dục"
+ },
+ {
+  "curriculumId": "TECH1802",
+  "name": "Cơ sở vật lí"
+ },
+ {
+  "curriculumId": "MILI2701",
+  "name": "Đường lối quốc phòng và an ninh của ĐCSVN"
+ },
+ {
+  "curriculumId": "POLI1903",
+  "name": "Pháp luật đại cương"
+ },
+ {
+  "curriculumId": "POLI2001",
+  "name": "Triết học Mác – Lênin"
+ },
+ {
+  "curriculumId": "PSYC1001",
+  "name": "Tâm lý học đại cương"
+ },
+ {
+  "curriculumId": "PHYL2401",
+  "name": "Giáo dục thể chất 1 (thể dục - điền kinh)"
+ },
+ {
+  "curriculumId": "COMP1013",
+  "name": "Lập trình nâng cao"
+ },
+ {
+  "curriculumId": "COMP1017",
+  "name": "Lập trình hướng đối tượng"
+ },
+ {
+  "curriculumId": "COMP1827",
+  "name": "Xác suất thống kê và ứng dụng trong giáo dục"
+ },
+ {
+  "curriculumId": "MATH1703",
+  "name": "Xác suất thống kê"
+ },
+ {
+  "curriculumId": "EDTE1841",
+  "name": "Giáo dục học đại cương"
+ },
+ {
+  "curriculumId": "PSYC2802",
+  "name": "Tâm lý học giáo dục"
+ },
+ {
+  "curriculumId": "PSYC2804",
+  "name": "Phương pháp nghiên cứu khoa học"
+ },
+ {
+  "curriculumId": "COMP1810",
+  "name": "Trí tuệ nhân tạo trong giáo dục"
+ },
+ {
+  "curriculumId": "COMP1812",
+  "name": "Trí tuệ nhân tạo và định hướng ứng dụng"
+ },
+ {
+  "curriculumId": "POLI2002",
+  "name": "Kinh tế chính trị học Mác - Lênin"
+ },
+ {
+  "curriculumId": "POLI2003",
+  "name": "Chủ nghĩa xã hội khoa học"
+ },
+ {
+  "curriculumId": "MILI2702",
+  "name": "Công tác quốc phòng và an ninh"
+ },
+ {
+  "curriculumId": "COMP1016",
+  "name": "Cấu trúc dữ liệu"
+ },
+ {
+  "curriculumId": "COMP1018",
+  "name": "Cơ sở dữ liệu"
+ },
+ {
+  "curriculumId": "COMP1019",
+  "name": "Lập trình trên Windows"
+ },
+ {
+  "curriculumId": "COMP1501",
+  "name": "Xác suất thống kê và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1701",
+  "name": "Lý thuyết đồ thị và ứng dụng"
+ },
+ {
+  "curriculumId": "EDTE1843",
+  "name": "Phát triển chương trình công nghệ giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1844",
+  "name": "Lập trình cơ bản và thiết kế phần mềm"
+ },
+ {
+  "curriculumId": "EDTE1845",
+  "name": "Khoa học dữ liệu và ứng dụng trong giáo dục"
+ },
+ {
+  "curriculumId": "EDUC2802",
+  "name": "Giáo dục học"
+ },
+ {
+  "curriculumId": "POLI2005",
+  "name": "Tư tưởng Hồ Chí Minh"
+ },
+ {
+  "curriculumId": "MILI2703",
+  "name": "Quân sự chung"
+ },
+ {
+  "curriculumId": "COMP1011",
+  "name": "Kiến trúc máy tính và hợp ngữ"
+ },
+ {
+  "curriculumId": "COMP1015",
+  "name": "Nhập môn mạng máy tính"
+ },
+ {
+  "curriculumId": "COMP1332",
+  "name": "Hệ điều hành"
+ },
+ {
+  "curriculumId": "COMP1401",
+  "name": "Phân tích và thiết kế giải thuật"
+ },
+ {
+  "curriculumId": "COMP1829",
+  "name": "Quản lý công việc hiệu quả theo Agile"
+ },
+ {
+  "curriculumId": "EDUT2801",
+  "name": "Phương pháp nghiên cứu khoa học và sư phạm ứng dụng"
+ },
+ {
+  "curriculumId": "EDUT2802",
+  "name": "Đại cương về lí luận dạy học"
+ },
+ {
+  "curriculumId": "EDTE1842",
+  "name": "Đánh giá trong giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1846",
+  "name": "Mạng máy tính và internet"
+ },
+ {
+  "curriculumId": "EDTE1847",
+  "name": "Tổ chức sự kiện giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1849",
+  "name": "Tiếng Anh chuyên ngành công nghệ giáo dục"
+ },
+ {
+  "curriculumId": "POLI2004",
+  "name": "Lịch sử Đảng cộng sản Việt Nam"
+ },
+ {
+  "curriculumId": "MILI2704",
+  "name": "Kỹ thuật chiến đấu bộ binh và chiến thuật"
+ },
+ {
+  "curriculumId": "COMP1044",
+  "name": "Nhập môn công nghệ phần mềm"
+ },
+ {
+  "curriculumId": "COMP1060",
+  "name": "Phân tích thiết kế hướng đối tượng"
+ },
+ {
+  "curriculumId": "COMP1314",
+  "name": "Trí tuệ nhân tạo"
+ },
+ {
+  "curriculumId": "COMP1818",
+  "name": "Phương pháp dạy học môn Tin học"
+ },
+ {
+  "curriculumId": "COMP1819",
+  "name": "Phát triển chương trình môn Tin học"
+ },
+ {
+  "curriculumId": "EDTE1802",
+  "name": "Tổ chức hoạt động dạy học và giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1803",
+  "name": "Thiết kế giảng dạy và mô hình"
+ },
+ {
+  "curriculumId": "EDTE1806",
+  "name": "E-Learning và môi trường học tập ảo"
+ },
+ {
+  "curriculumId": "EDTE1808",
+  "name": "Máy học và AI trong giáo dục"
+ },
+ {
+  "curriculumId": "EDUC1810",
+  "name": "Dịch vụ giáo dục trong tổ chức giáo dục"
+ },
+ {
+  "curriculumId": "COMP1712",
+  "name": "Học máy"
+ },
+ {
+  "curriculumId": "COMP1804",
+  "name": "Lập trình Python"
+ },
+ {
+  "curriculumId": "COMP1050",
+  "name": "Xử lý ảnh số"
+ },
+ {
+  "curriculumId": "COMP1502",
+  "name": "Quy hoạch tuyến tính và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1803",
+  "name": "Lập trình PHP"
+ },
+ {
+  "curriculumId": "COMP1032",
+  "name": "Phân tích và thiết kế hệ thống thông tin"
+ },
+ {
+  "curriculumId": "COMP1807",
+  "name": "Ứng dụng công nghệ thông tin trong dạy học môn Tin học"
+ },
+ {
+  "curriculumId": "COMP1817",
+  "name": "Lập trình trực quan và Robotics"
+ },
+ {
+  "curriculumId": "COMP1828",
+  "name": "Kiểm tra, đánh giá trong môn Tin học"
+ },
+ {
+  "curriculumId": "EDTE1804",
+  "name": "Phát triển phần mềm giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1805",
+  "name": "Phân tích dữ liệu học tập và ứng dụng"
+ },
+ {
+  "curriculumId": "EDTE1850",
+  "name": "Thực hành nghề nghiệp"
+ },
+ {
+  "curriculumId": "COMP1031",
+  "name": "Công nghệ web"
+ },
+ {
+  "curriculumId": "COMP1042",
+  "name": "Công nghệ Java"
+ },
+ {
+  "curriculumId": "COMP1704",
+  "name": "Nhập môn DevOps"
+ },
+ {
+  "curriculumId": "COMP1715",
+  "name": "Xử lý ngôn ngữ tự nhiên"
+ },
+ {
+  "curriculumId": "COMP1410",
+  "name": "Thực tập nghề nghiệp 1"
+ },
+ {
+  "curriculumId": "COMP1809",
+  "name": "Thực hành nghề nghiệp"
+ },
+ {
+  "curriculumId": "PSYC2803",
+  "name": "Khởi nghiệp"
+ },
+ {
+  "curriculumId": "COMP1808",
+  "name": "Thực hành dạy học môn Tin học"
+ },
+ {
+  "curriculumId": "COMP1816",
+  "name": "Quản trị hệ thống thông tin"
+ },
+ {
+  "curriculumId": "COMP1820",
+  "name": "Đào tạo điện tử (e-Learning) và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1823",
+  "name": "Thực tập sư phạm 1"
+ },
+ {
+  "curriculumId": "EDTE1801",
+  "name": "Tích hợp công nghệ giáo dục vào dạy học"
+ },
+ {
+  "curriculumId": "EDTE1807",
+  "name": "Học liệu số và truyền thông đa phương tiện"
+ },
+ {
+  "curriculumId": "EDTE1851",
+  "name": "Thực tập nghề nghiệp 1"
+ },
+ {
+  "curriculumId": "COMP1313",
+  "name": "Điện toán đám mây"
+ },
+ {
+  "curriculumId": "COMP1504",
+  "name": "Thị giác máy tính và ứng dụng"
+ },
+ {
+  "curriculumId": "EDTE1836",
+  "name": "Công nghệ thực tế ảo/thực tế tăng cường (VR/AR) và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1811",
+  "name": "Thực tập nghề nghiệp 2"
+ },
+ {
+  "curriculumId": "COMP1083",
+  "name": "Khóa luận tốt nghiệp"
+ },
+ {
+  "curriculumId": "COMP1824",
+  "name": "Thực tập sư phạm 2"
+ },
+ {
+  "curriculumId": "COMP1040",
+  "name": "Khóa luận tốt nghiệp"
+ },
+ {
+  "curriculumId": "EDTE1852",
+  "name": "Thực tập nghề nghiệp 2"
+ },
+ {
+  "curriculumId": "EDTE1864",
+  "name": "Khóa luận tốt nghiệp"
+ },
+ {
+  "curriculumId": "PHYL2",
+  "name": "Giáo dục thể chất 2"
+ },
+ {
+  "curriculumId": "DOMS0",
+  "name": "Giáo dục đời sống"
+ },
+ {
+  "curriculumId": "EDUC2801",
+  "name": "Phương pháp học tập hiệu quả"
+ },
+ {
+  "curriculumId": "PSYC1493",
+  "name": "Kỹ năng thích ứng và giải quyết vấn đề"
+ },
+ {
+  "curriculumId": "PSYC2801",
+  "name": "Kỹ năng làm việc nhóm và tư duy sáng tạo"
+ },
+ {
+  "curriculumId": "PHYL3",
+  "name": "Giáo dục thể chất 3"
+ },
+ {
+  "curriculumId": "COMP1024",
+  "name": "Các hệ cơ sở dữ liệu"
+ },
+ {
+  "curriculumId": "COMP1041",
+  "name": "Cơ sở dữ liệu nâng cao"
+ },
+ {
+  "curriculumId": "COMP1043",
+  "name": "Hệ thống mã nguồn mở"
+ },
+ {
+  "curriculumId": "COMP1071",
+  "name": "Nghi thức giao tiếp mạng (CISCO 1)"
+ },
+ {
+  "curriculumId": "COMP1304",
+  "name": "Phát triển ứng dụng trên thiết bị di động"
+ },
+ {
+  "curriculumId": "COMP1305",
+  "name": "Quản lý dự án công nghệ thông tin"
+ },
+ {
+  "curriculumId": "COMP1307",
+  "name": "Kiểm thử phần mềm cơ bản"
+ },
+ {
+  "curriculumId": "COMP1308",
+  "name": "Phát triển ứng dụng trò chơi"
+ },
+ {
+  "curriculumId": "COMP1709",
+  "name": "Hệ thống nhúng và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1046",
+  "name": "Các hệ cơ sở tri thức"
+ },
+ {
+  "curriculumId": "COMP1047",
+  "name": "Đồ hoạ máy tính"
+ },
+ {
+  "curriculumId": "COMP1064",
+  "name": "Công nghệ .NET"
+ },
+ {
+  "curriculumId": "COMP1065",
+  "name": "Chuyên đề Oracle"
+ },
+ {
+  "curriculumId": "COMP1076",
+  "name": "Quản trị mạng với Linux"
+ },
+ {
+  "curriculumId": "COMP1085",
+  "name": "Hệ thống quản trị doanh nghiệp"
+ },
+ {
+  "curriculumId": "COMP1306",
+  "name": "Xây dựng dự án công nghệ thông tin"
+ },
+ {
+  "curriculumId": "COMP1310",
+  "name": "Hệ tư vấn thông tin"
+ },
+ {
+  "curriculumId": "COMP1311",
+  "name": "Bảo mật cơ sở dữ liệu"
+ },
+ {
+  "curriculumId": "COMP1315",
+  "name": "Khai thác dữ liệu và ứng dụng"
+ },
+ {
+  "curriculumId": "COMP1318",
+  "name": "Các phương pháp học thống kê"
+ },
+ {
+  "curriculumId": "COMP1326",
+  "name": "Lắp ráp, cài đặt và bảo trì máy tính"
+ },
+ {
+  "curriculumId": "COMP1069",
+  "name": "Công nghệ phần mềm nâng cao"
+ },
+ {
+  "curriculumId": "COMP1084",
+  "name": "Thương mại điện tử"
+ },
+ {
+  "curriculumId": "COMP1309",
+  "name": "Kiểm thử phần mềm nâng cao"
+ },
+ {
+  "curriculumId": "COMP1325",
+  "name": "Máy học nâng cao"
+ },
+ {
+  "curriculumId": "COMP1703",
+  "name": "Phát triển ứng dụng di động nâng cao"
+ },
+ {
+  "curriculumId": "COMP1714",
+  "name": "Khai thác dữ liệu văn bản"
+ },
+ {
+  "curriculumId": "COMP1813",
+  "name": "Hồ sơ tốt nghiệp"
+ },
+ {
+  "curriculumId": "EDUC2803",
+  "name": "Khởi nghiệp và giáo dục khởi nghiệp"
+ },
+ {
+  "curriculumId": "COMP1821",
+  "name": "Dạy học lập trình nâng cao ở trường PT"
+ },
+ {
+  "curriculumId": "COMP1822",
+  "name": "Dạy học chuyên đề học tập môn Tin học"
+ },
+ {
+  "curriculumId": "COMP1825",
+  "name": "Tổ chức dạy học chủ đề STEM ở trường PT"
+ },
+ {
+  "curriculumId": "COMP1814",
+  "name": "Sản phẩm nghiên cứu"
+ },
+ {
+  "curriculumId": "COMP1826",
+  "name": "Hồ sơ tốt nghiệp"
+ },
+ {
+  "curriculumId": "EDTE1860",
+  "name": "Lãnh đạo và quản lí lớp học"
+ },
+ {
+  "curriculumId": "EDTE1861",
+  "name": "Phương tiện và thiết bị dạy học trong môi trường số"
+ },
+ {
+  "curriculumId": "EDTE1862",
+  "name": "An ninh mạng và bảo mật dữ liệu"
+ },
+ {
+  "curriculumId": "EDTE1863",
+  "name": "Phân tích và thiết kế HTTT giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1811",
+  "name": "Thiết kế dạy học với các công cụ thông minh"
+ },
+ {
+  "curriculumId": "EDTE1812",
+  "name": "Lựa chọn công nghệ và thiết kế HĐ trực tuyến"
+ },
+ {
+  "curriculumId": "EDTE1813",
+  "name": "Dạy học phân hóa và tích hợp"
+ },
+ {
+  "curriculumId": "EDTE1821",
+  "name": "Thiết kế và biên tập video số"
+ },
+ {
+  "curriculumId": "EDTE1825",
+  "name": "Thiết kế đồ họa thông tin và hoạt hình 2D"
+ },
+ {
+  "curriculumId": "EDTE1827",
+  "name": "Thiết kế và lập trình web đơn giản"
+ },
+ {
+  "curriculumId": "EDTE1831",
+  "name": "Quản trị hệ thống đào tạo trực tuyến"
+ },
+ {
+  "curriculumId": "EDTE1833",
+  "name": "Phát triển ứng dụng dựa trên công cụ AI"
+ },
+ {
+  "curriculumId": "EDTE1834",
+  "name": "Công nghệ di động và ứng dụng trong GD"
+ },
+ {
+  "curriculumId": "EDTE1815",
+  "name": "Thiết kế nội dung bài giảng tương tác"
+ },
+ {
+  "curriculumId": "EDTE1816",
+  "name": "Thiết kế công cụ kiểm tra, đánh giá"
+ },
+ {
+  "curriculumId": "EDTE1817",
+  "name": "Dạy học với các công cụ đa phương tiện"
+ },
+ {
+  "curriculumId": "EDTE1822",
+  "name": "Biên tập và xuất bản nội dung học liệu số"
+ },
+ {
+  "curriculumId": "EDTE1823",
+  "name": "Tương tác người - máy và ứng dụng trong GD"
+ },
+ {
+  "curriculumId": "EDTE1826",
+  "name": "Robotics và lập trình trực quan"
+ },
+ {
+  "curriculumId": "EDTE1835",
+  "name": "Trò chơi học tập và mô phỏng trong giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1837",
+  "name": "Cloud Computing và ứng dụng trong giáo dục"
+ },
+ {
+  "curriculumId": "EDTE1865",
+  "name": "Hồ sơ tốt nghiệp"
+ },
+ {
+  "curriculumId": "EDTE1866",
+  "name": "Sản phẩm nghiên cứu"
+ }
+]

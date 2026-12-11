@@ -1,0 +1,42 @@
+[
+ {
+  "id": "K52",
+  "admissionYear": 2026,
+  "programs": {
+   "cntt": "du-lieu-hien-co",
+   "sp-tin": "du-lieu-hien-co",
+   "cngd": "du-lieu-hien-co"
+  },
+  "verificationStatus": "unverified"
+ },
+ {
+  "id": "K51",
+  "admissionYear": 2025,
+  "programs": {
+   "cntt": "du-lieu-hien-co",
+   "sp-tin": "du-lieu-hien-co",
+   "cngd": "du-lieu-hien-co"
+  },
+  "verificationStatus": "unverified"
+ },
+ {
+  "id": "K50",
+  "admissionYear": 2024,
+  "programs": {
+   "cntt": "du-lieu-hien-co",
+   "sp-tin": "du-lieu-hien-co",
+   "cngd": "du-lieu-hien-co"
+  },
+  "verificationStatus": "unverified"
+ },
+ {
+  "id": "K49",
+  "admissionYear": 2023,
+  "programs": {
+   "cntt": "du-lieu-hien-co",
+   "sp-tin": "du-lieu-hien-co",
+   "cngd": "du-lieu-hien-co"
+  },
+  "verificationStatus": "unverified"
+ }
+]
